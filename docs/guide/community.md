@@ -46,6 +46,7 @@ Cap's own server also [runs on Workers](./capd/workers.md).
 | WordPress | [cap-captcha-wordpress](https://github.com/forge28labs/cap-captcha-wordpress) | Login and comments |
 | Laravel | [laravel-cap](https://github.com/oliweb-ch/laravel-cap) | Forms, with Blade directives, middleware and validation rules |
 | Statamic | [statamic-cap](https://github.com/oliweb-ch/statamic-cap) | Forms |
+| WhatsApp | [whatsapp-link-guard](https://github.com/arabybot/whatsapp-link-guard) | The phone number behind a `wa.me` link. Server part for Node.js, Workers and PHP. See its [guide](https://arabybot.com/guides/whatsapp-link-captcha?lang=en). |
 | Symfony | [cap-bundle](https://github.com/silarhi/cap-bundle) | Forms, with a form type, a validator and Turbo support. See its [docs](https://cap-bundle.silarhi.dev). |
 | Keycloak | [schwebke/cap-captcha-keycloak](https://github.com/schwebke/cap-captcha-keycloak) | The registration flow |
 | Node.js | [cap-client](https://codeberg.org/sanin/cap-client) | Your routes, with a client and Express middleware for verifying tokens |
