@@ -44,6 +44,7 @@ Cap's own server also [runs on Workers](./capd/workers.md).
 | --- | --- | --- |
 | WordPress | [oliweb-proof-of-work-for-cap](https://github.com/oliweb-ch/oliweb-proof-of-work-for-cap) | Comments, login, registration and WooCommerce checkout |
 | WordPress | [cap-captcha-wordpress](https://github.com/forge28labs/cap-captcha-wordpress) | Login and comments |
+| OpenCart | [opencart-turnstile-hcaptcha](https://github.com/arabyhost/opencart-turnstile-hcaptcha) | Registration, contact, review and return forms. See its [guide](https://arabyhost.com/en/guides/opencart-captcha/). |
 | Laravel | [laravel-cap](https://github.com/oliweb-ch/laravel-cap) | Forms, with Blade directives, middleware and validation rules |
 | Statamic | [statamic-cap](https://github.com/oliweb-ch/statamic-cap) | Forms |
 | WhatsApp | [whatsapp-link-guard](https://github.com/arabybot/whatsapp-link-guard) | The phone number behind a `wa.me` link. Server part for Node.js, Workers and PHP. See its [guide](https://arabybot.com/guides/whatsapp-link-captcha?lang=en). |
